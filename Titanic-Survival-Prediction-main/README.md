@@ -32,7 +32,7 @@ pip install pandas numpy seaborn matplotlib scikit-learn
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Atharv564/titanic-survival-prediction.git
+   git clone https://github.com/varshabombe10/titanic-survival-prediction.git
    cd titanic-survival-prediction
    ```
 
@@ -82,4 +82,4 @@ The project includes the following visualizations:
 3. **Correlation Heatmap**  
    - A heatmap to visualize feature correlations.
   
-## 👨‍💻 Developed By [Atharv](https://github.com/Atharv564)  
+## 👨‍💻 Developed By (https://github.com/varshabombe10) 
